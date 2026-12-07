@@ -11,7 +11,7 @@ End-to-end retail data engineering and SQL analytics project analysing multi-pro
 - Wrote 10 analytical SQL queries (`q1`–`q10`) covering monthly revenue trends, category revenue share, top stores per province, salary and SASSA grant payday lift, load-shedding product mix shifts, retail vs. wholesale performance, customer retention, customer value segmentation, gross margin by category, and new store ramp-up curves.
 - Built an automated Python visualization pipeline (`charts.py`) producing 9 publication-ready analytical charts (`01_monthly_revenue.png` through `09_customer_segments.png`) directly from the query outputs.
 - **Tools:** SQL, Python, pandas, matplotlib, Relational Database Design, Data Validation
-- 🔗 View repository - https://github.com/mazibukobaldwin55/Lekker-Basket *(update link if your repo slug differs)*
+- 🔗 View repository - https://github.com/mazibukobaldwin55/Lekker-Basket 
 
 ### 🔹 Premier League Player Market Value Prediction (2026)
 Machine learning model and interactive web app that predicts a Premier League player's end-of-season market value from age, on-pitch output, club success, and last year's valuation, with calibrated prediction intervals.
